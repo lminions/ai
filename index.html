@@ -72,14 +72,52 @@
                 
                 <!-- Logo -->
                 <a href="#" class="flex items-center gap-2.5 group">
-                    <div class="w-12 h-12 bg-minion-yellow rounded-2xl flex items-center justify-center shadow-md shadow-yellow-200 group-hover:rotate-6 transition-transform duration-300">
-                        <!-- Custom Minion Goggles SVG Icon -->
-                        <svg class="w-8 h-8 text-slate-900" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <circle cx="8.5" cy="12" r="3.5" fill="#1B4998" stroke="currentColor" stroke-width="2"/>
-                            <circle cx="15.5" cy="12" r="3.5" fill="#1B4998" stroke="currentColor" stroke-width="2"/>
-                            <circle cx="8.5" cy="12" r="1.5" fill="white"/>
-                            <circle cx="15.5" cy="12" r="1.5" fill="white"/>
-                            <path d="M2 12h3M19 12h3" stroke-linecap="round"/>
+                    <div class="w-12 h-12 bg-gradient-to-br from-amber-300 via-minion-yellow to-yellow-500 rounded-2xl flex items-center justify-center shadow-md shadow-yellow-300/50 group-hover:rotate-6 transition-transform duration-300 border border-yellow-200">
+                        <!-- Photorealistic 3D Minion Goggles SVG Icon -->
+                        <svg class="w-10 h-10 drop-shadow-md" viewBox="0 0 100 100" fill="none">
+                            <defs>
+                                <linearGradient id="logoMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#FFFFFF"/>
+                                    <stop offset="25%" stop-color="#CBD5E1"/>
+                                    <stop offset="50%" stop-color="#64748B"/>
+                                    <stop offset="75%" stop-color="#94A3B8"/>
+                                    <stop offset="100%" stop-color="#1E293B"/>
+                                </linearGradient>
+                                <linearGradient id="logoStrap" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#020617"/>
+                                    <stop offset="50%" stop-color="#334155"/>
+                                    <stop offset="100%" stop-color="#020617"/>
+                                </linearGradient>
+                                <radialGradient id="logoGlass" cx="35%" cy="35%" r="65%">
+                                    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+                                    <stop offset="45%" stop-color="#E2E8F0" stop-opacity="0.15"/>
+                                    <stop offset="100%" stop-color="#0F172A" stop-opacity="0.75"/>
+                                </radialGradient>
+                                <radialGradient id="logoIris" cx="40%" cy="40%" r="60%">
+                                    <stop offset="0%" stop-color="#F59E0B"/>
+                                    <stop offset="60%" stop-color="#B45309"/>
+                                    <stop offset="100%" stop-color="#451A03"/>
+                                </radialGradient>
+                            </defs>
+                            <!-- Leather Strap -->
+                            <rect x="5" y="42" width="90" height="16" rx="4" fill="url(#logoStrap)" stroke="#020617" stroke-width="1.5"/>
+                            <line x1="8" y1="45" x2="92" y2="45" stroke="#475569" stroke-linecap="round" stroke-dasharray="2 3" stroke-width="1"/>
+                            <line x1="8" y1="55" x2="92" y2="55" stroke="#475569" stroke-linecap="round" stroke-dasharray="2 3" stroke-width="1"/>
+                            <!-- Outer Metal Rim -->
+                            <circle cx="50" cy="50" r="30" fill="url(#logoMetal)" filter="drop-shadow(0px 4px 6px rgba(0,0,0,0.3))"/>
+                            <circle cx="50" cy="50" r="23" fill="#020617"/>
+                            <!-- Eye Base -->
+                            <circle cx="50" cy="50" r="21" fill="#F8FAFC"/>
+                            <circle cx="50" cy="50" r="11" fill="url(#logoIris)"/>
+                            <circle cx="50" cy="50" r="4.5" fill="#09090B"/>
+                            <!-- Specular Reflection -->
+                            <ellipse cx="44" cy="44" rx="3.5" ry="2" transform="rotate(-25 44 44)" fill="#FFFFFF" opacity="0.95"/>
+                            <circle cx="54" cy="54" r="1.2" fill="#FFFFFF" opacity="0.7"/>
+                            <!-- Glass Lens Overcoat -->
+                            <circle cx="50" cy="50" r="21" fill="url(#logoGlass)"/>
+                            <!-- Metal Rivets -->
+                            <circle cx="22" cy="50" r="2" fill="#CBD5E1" stroke="#334155" stroke-width="0.5"/>
+                            <circle cx="78" cy="50" r="2" fill="#CBD5E1" stroke="#334155" stroke-width="0.5"/>
                         </svg>
                     </div>
                     <div class="flex flex-col">
@@ -152,41 +190,114 @@
                 </div>
                 <!-- Banner Image Graphic featuring Bob & Tim Minion -->
                 <div class="md:col-span-5 flex justify-center relative">
-                    <div class="relative w-64 h-64 sm:w-80 sm:h-80 bg-white rounded-3xl p-4 shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-500 border-4 border-white flex flex-col items-center justify-center text-center">
-                        <div class="w-full h-48 rounded-2xl mb-3 overflow-hidden bg-gradient-to-b from-amber-100 to-yellow-200 flex items-center justify-center relative">
-                            <!-- Minion Graphic SVG -->
-                            <svg class="w-36 h-36 drop-shadow-md" viewBox="0 0 200 200" fill="none">
-                                <!-- Minion Body -->
-                                <rect x="50" y="40" width="100" height="120" rx="50" fill="#FFD000"/>
-                                <!-- Goggles Band -->
-                                <rect x="45" y="65" width="110" height="16" fill="#334155"/>
-                                <!-- Left Eye / Goggle -->
-                                <circle cx="80" cy="73" r="18" fill="#94A3B8" stroke="#334155" stroke-width="4"/>
-                                <circle cx="80" cy="73" r="12" fill="white"/>
-                                <circle cx="80" cy="73" r="5" fill="#78350F"/>
-                                <circle cx="82" cy="71" r="2" fill="white"/>
-                                <!-- Right Eye / Goggle -->
-                                <circle cx="120" cy="73" r="18" fill="#94A3B8" stroke="#334155" stroke-width="4"/>
-                                <circle cx="120" cy="73" r="12" fill="white"/>
-                                <circle cx="120" cy="73" r="5" fill="#1E3A8A"/>
-                                <circle cx="122" cy="71" r="2" fill="white"/>
-                                <!-- Smile -->
-                                <path d="M 85 115 Q 100 130 115 115" stroke="#334155" stroke-width="4" stroke-linecap="round" fill="none"/>
-                                <!-- Overalls -->
-                                <path d="M 60 120 L 140 120 L 140 155 Q 100 165 60 155 Z" fill="#1B4998"/>
-                                <rect x="70" y="105" width="12" height="20" fill="#1B4998"/>
-                                <rect x="118" y="105" width="12" height="20" fill="#1B4998"/>
-                                <!-- Pocket Logo -->
-                                <circle cx="100" cy="138" r="8" fill="#334155"/>
-                                <text x="97" y="142" fill="#FFD000" font-size="10" font-weight="bold">G</text>
+                    <div class="relative w-72 h-72 sm:w-84 sm:h-84 bg-white/90 backdrop-blur-xl rounded-3xl p-4 shadow-2xl rotate-2 hover:rotate-0 transition-all duration-500 border-4 border-white flex flex-col items-center justify-center text-center group">
+                        <div class="w-full h-52 rounded-2xl mb-3 overflow-hidden bg-gradient-to-b from-amber-50 via-yellow-100 to-amber-200 flex items-center justify-center relative shadow-inner">
+                            <!-- Photorealistic 3D Minion Bob & Tim Bear SVG Graphic -->
+                            <svg class="w-48 h-48 drop-shadow-2xl transition-transform duration-500 group-hover:scale-105" viewBox="0 0 240 240" fill="none">
+                                <defs>
+                                    <linearGradient id="heroBodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#FFF066"/>
+                                        <stop offset="40%" stop-color="#FFD000"/>
+                                        <stop offset="85%" stop-color="#E6A100"/>
+                                        <stop offset="100%" stop-color="#B37400"/>
+                                    </linearGradient>
+                                    <linearGradient id="heroMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#FFFFFF"/>
+                                        <stop offset="30%" stop-color="#E2E8F0"/>
+                                        <stop offset="60%" stop-color="#64748B"/>
+                                        <stop offset="90%" stop-color="#334155"/>
+                                    </linearGradient>
+                                    <radialGradient id="heroGlass" cx="30%" cy="30%" r="70%">
+                                        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+                                        <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.1"/>
+                                        <stop offset="100%" stop-color="#020617" stop-opacity="0.6"/>
+                                    </radialGradient>
+                                    <radialGradient id="brownEye" cx="35%" cy="35%" r="65%">
+                                        <stop offset="0%" stop-color="#D97706"/>
+                                        <stop offset="70%" stop-color="#78350F"/>
+                                        <stop offset="100%" stop-color="#361102"/>
+                                    </radialGradient>
+                                    <radialGradient id="greenEye" cx="35%" cy="35%" r="65%">
+                                        <stop offset="0%" stop-color="#4ADE80"/>
+                                        <stop offset="65%" stop-color="#15803D"/>
+                                        <stop offset="100%" stop-color="#052E16"/>
+                                    </radialGradient>
+                                    <linearGradient id="denimGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" stop-color="#2563EB"/>
+                                        <stop offset="50%" stop-color="#1B4998"/>
+                                        <stop offset="100%" stop-color="#0F2B61"/>
+                                    </linearGradient>
+                                    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+                                        <feDropShadow dx="0" dy="8" stdDeviation="6" flood-opacity="0.25"/>
+                                    </filter>
+                                </defs>
+                                
+                                <!-- Soft Ambient Base Shadow -->
+                                <ellipse cx="120" cy="215" rx="70" ry="12" fill="#020617" opacity="0.2" />
+
+                                <!-- Minion Body (3D Volume Shaded) -->
+                                <rect x="55" y="35" width="110" height="150" rx="55" fill="url(#heroBodyGrad)" filter="url(#softShadow)"/>
+
+                                <!-- Overalls Denim Base -->
+                                <path d="M 65 130 L 155 130 C 155 170 145 190 120 190 C 95 190 65 170 65 130 Z" fill="url(#denimGrad)"/>
+                                <path d="M 75 110 L 92 110 L 92 135 L 75 135 Z" fill="url(#denimGrad)"/>
+                                <path d="M 128 110 L 145 110 L 145 135 L 128 135 Z" fill="url(#denimGrad)"/>
+
+                                <!-- Overall Straps Buttons -->
+                                <circle cx="83.5" cy="130" r="3" fill="#1E293B"/>
+                                <circle cx="136.5" cy="130" r="3" fill="#1E293B"/>
+                                <!-- Gru Pocket Patch -->
+                                <path d="M 98 142 L 122 142 L 122 160 Q 110 166 98 160 Z" fill="#133570" stroke="#1E40AF" stroke-width="1"/>
+                                <circle cx="110" cy="151" r="6" fill="#1E293B"/>
+                                <text x="107" y="154.5" fill="#FFD000" font-size="8" font-weight="900">G</text>
+
+                                <!-- Leather Goggle Strap -->
+                                <rect x="48" y="66" width="124" height="20" rx="4" fill="#0F172A"/>
+                                <line x1="50" y1="69" x2="170" y2="69" stroke="#475569" stroke-dasharray="3 3"/>
+                                <line x1="50" y1="83" x2="170" y2="83" stroke="#475569" stroke-dasharray="3 3"/>
+
+                                <!-- LEFT GOGGLE (Brown Eye - Heterochromia) -->
+                                <circle cx="90" cy="76" r="23" fill="url(#heroMetal)" filter="url(#softShadow)"/>
+                                <circle cx="90" cy="76" r="17" fill="#020617"/>
+                                <circle cx="90" cy="76" r="15" fill="#FFFFFF"/>
+                                <circle cx="90" cy="76" r="8" fill="url(#brownEye)"/>
+                                <circle cx="90" cy="76" r="3.5" fill="#020617"/>
+                                <ellipse cx="86" cy="72" rx="3.5" ry="2" transform="rotate(-20 86 72)" fill="#FFFFFF" opacity="0.9"/>
+                                <circle cx="90" cy="76" r="15" fill="url(#heroGlass)"/>
+
+                                <!-- RIGHT GOGGLE (Green Eye - Bob's Iconic Eye) -->
+                                <circle cx="135" cy="76" r="23" fill="url(#heroMetal)" filter="url(#softShadow)"/>
+                                <circle cx="135" cy="76" r="17" fill="#020617"/>
+                                <circle cx="135" cy="76" r="15" fill="#FFFFFF"/>
+                                <circle cx="135" cy="76" r="8" fill="url(#greenEye)"/>
+                                <circle cx="135" cy="76" r="3.5" fill="#020617"/>
+                                <ellipse cx="131" cy="72" rx="3.5" ry="2" transform="rotate(-20 131 72)" fill="#FFFFFF" opacity="0.9"/>
+                                <circle cx="135" cy="76" r="15" fill="url(#heroGlass)"/>
+
+                                <!-- Big Cheerful Smile -->
+                                <path d="M 94 106 Q 112 124 130 106" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+
+                                <!-- Tim Teddy Bear Held in Arm -->
+                                <g filter="url(#softShadow)">
+                                    <circle cx="158" cy="145" r="16" fill="#92400E"/>
+                                    <circle cx="149" cy="133" r="6" fill="#78350F"/>
+                                    <circle cx="167" cy="133" r="6" fill="#78350F"/>
+                                    <circle cx="158" cy="148" r="5" fill="#FDE68A"/>
+                                    <circle cx="158" cy="146" r="2" fill="#451A03"/>
+                                    <!-- Button Eyes for Tim -->
+                                    <circle cx="152" cy="141" r="2.5" fill="#1E293B"/>
+                                    <circle cx="164" cy="141" r="2.5" fill="#1E293B"/>
+                                    <line x1="151" y1="141" x2="153" y2="141" stroke="#F8FAFC"/>
+                                    <line x1="163" y1="141" x2="165" y2="141" stroke="#F8FAFC"/>
+                                </g>
                             </svg>
                         </div>
                         <div class="flex items-center justify-between w-full px-2">
                             <div>
-                                <h3 class="font-bold text-slate-900 text-sm text-left">Bob's Teddy Bear "Tim"</h3>
-                                <p class="text-xs text-slate-500 text-left">Limited Edition Plush</p>
+                                <h3 class="font-extrabold text-slate-900 text-sm text-left">Bob's Teddy Bear "Tim"</h3>
+                                <p class="text-xs text-slate-500 text-left font-medium">3D Photorealistic Plush</p>
                             </div>
-                            <span class="bg-minion-yellow font-black text-slate-900 text-sm px-2.5 py-1 rounded-lg">$24.99</span>
+                            <span class="bg-minion-yellow font-black text-slate-900 text-sm px-3 py-1 rounded-xl shadow-sm border border-yellow-300">$24.99</span>
                         </div>
                     </div>
                 </div>
@@ -339,6 +450,7 @@
                 <!-- Contact & Social -->
                 <div>
                     <h5 class="text-white font-bold mb-4 text-sm uppercase tracking-wider">Connect With Us</h5>
+                    <p class="text-xs text-slate-400 mb-1">WhatsApp: +62 813-1461-1192</p>
                     <p class="text-xs text-slate-400 mb-3">Minion HQ: 123 Supervillain Lair, Despicable City</p>
                     <div class="flex gap-3 mb-4">
                         <a href="#" class="w-9 h-9 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:bg-minion-yellow hover:text-slate-900 transition-colors"><i data-lucide="instagram" class="w-4 h-4"></i></a>
@@ -604,173 +716,446 @@
         </div>
     </div>
 
+    <!-- FLOATING WHATSAPP CHAT BUTTON -->
+    <a href="https://wa.me/6281314611192?text=Bello!%20I%20have%20a%20question%20about%20BelloMart%20merch!%20%F0%9F%8D%8C" 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       aria-label="Chat on WhatsApp" 
+       class="fixed bottom-5 left-5 z-40 bg-[#25D366] hover:bg-[#20ba5a] text-white p-3.5 rounded-full shadow-2xl flex items-center gap-2 group transition-all duration-300 hover:scale-110 active:scale-95 border-2 border-white">
+        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+        </svg>
+        <span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-500 ease-in-out whitespace-nowrap text-xs font-bold pl-0 group-hover:pl-1">
+            Chat with us
+        </span>
+    </a>
+
     <!-- TOAST NOTIFICATION CONTAINER -->
     <div id="toastContainer" class="fixed bottom-5 right-5 z-50 space-y-2 pointer-events-none"></div>
 
     <!-- APPLICATION JAVASCRIPT -->
     <script>
-        // SVG GENERATOR FOR CUSTOM MINIONS MERCH IMAGES
+        // SVG GENERATOR FOR PHOTOREALISTIC MINIONS MERCH IMAGES
         function generateMinionSvg(type) {
             const svgs = {
                 bobPlush: `
-                    <svg viewBox="0 0 200 200" class="w-full h-full p-4 drop-shadow-md">
-                        <rect width="200" height="200" rx="30" fill="#FEF3C7"/>
-                        <!-- Bob Minion Body -->
-                        <rect x="60" y="30" width="80" height="120" rx="40" fill="#FFD000"/>
-                        <!-- Goggles Band -->
-                        <rect x="55" y="55" width="90" height="14" fill="#334155"/>
-                        <!-- Left Eye (Brown) -->
-                        <circle cx="85" cy="62" r="15" fill="#94A3B8" stroke="#334155" stroke-width="3"/>
-                        <circle cx="85" cy="62" r="10" fill="white"/>
-                        <circle cx="85" cy="62" r="4" fill="#78350F"/>
-                        <!-- Right Eye (Green) -->
-                        <circle cx="115" cy="62" r="15" fill="#94A3B8" stroke="#334155" stroke-width="3"/>
-                        <circle cx="115" cy="62" r="10" fill="white"/>
-                        <circle cx="115" cy="62" r="4" fill="#15803D"/>
-                        <!-- Big Happy Smile -->
-                        <path d="M 85 95 Q 100 115 115 95" stroke="#334155" stroke-width="4" stroke-linecap="round" fill="none"/>
-                        <!-- Overalls -->
-                        <path d="M 68 110 L 132 110 L 132 145 Q 100 155 68 145 Z" fill="#1B4998"/>
-                        <!-- Tim Bear in arm -->
-                        <circle cx="135" cy="115" r="14" fill="#92400E"/>
-                        <circle cx="128" cy="105" r="5" fill="#78350F"/>
-                        <circle cx="142" cy="105" r="5" fill="#78350F"/>
-                        <circle cx="135" cy="115" r="3" fill="#FEF3C7"/>
-                        <!-- Label Badge -->
-                        <rect x="10" y="165" width="180" height="24" rx="12" fill="#1B4998"/>
-                        <text x="100" y="181" font-size="11" font-weight="800" fill="#FFD000" text-anchor="middle">OFFICIAL BOB & TIM PLUSH</text>
+                    <svg viewBox="0 0 200 200" class="w-full h-full p-2 drop-shadow-xl">
+                        <defs>
+                            <linearGradient id="bgBob" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#FFFBEB"/>
+                                <stop offset="100%" stop-color="#FEF3C7"/>
+                            </linearGradient>
+                            <radialGradient id="bobBody" cx="35%" cy="30%" r="70%">
+                                <stop offset="0%" stop-color="#FFE033"/>
+                                <stop offset="60%" stop-color="#FFD000"/>
+                                <stop offset="100%" stop-color="#C79200"/>
+                            </radialGradient>
+                            <linearGradient id="chromeGoggle" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#FFFFFF"/>
+                                <stop offset="30%" stop-color="#E2E8F0"/>
+                                <stop offset="55%" stop-color="#64748B"/>
+                                <stop offset="85%" stop-color="#334155"/>
+                                <stop offset="100%" stop-color="#0F172A"/>
+                            </linearGradient>
+                            <radialGradient id="lensReflect" cx="30%" cy="30%" r="70%">
+                                <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+                                <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0.15"/>
+                                <stop offset="100%" stop-color="#020617" stop-opacity="0.75"/>
+                            </radialGradient>
+                            <radialGradient id="eyeGreen" cx="35%" cy="35%" r="65%">
+                                <stop offset="0%" stop-color="#4ADE80"/>
+                                <stop offset="65%" stop-color="#15803D"/>
+                                <stop offset="100%" stop-color="#052E16"/>
+                            </radialGradient>
+                            <radialGradient id="eyeBrown" cx="35%" cy="35%" r="65%">
+                                <stop offset="0%" stop-color="#F59E0B"/>
+                                <stop offset="65%" stop-color="#78350F"/>
+                                <stop offset="100%" stop-color="#361102"/>
+                            </radialGradient>
+                            <linearGradient id="denimBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="#2563EB"/>
+                                <stop offset="60%" stop-color="#1B4998"/>
+                                <stop offset="100%" stop-color="#0F2B61"/>
+                            </linearGradient>
+                            <filter id="shadowDepth" x="-20%" y="-20%" width="140%" height="140%">
+                                <feGaussianBlur in="SourceAlpha" stdDeviation="5"/>
+                                <feOffset dx="0" dy="6" result="offsetblur"/>
+                                <feComponentTransfer><feFuncA type="linear" slope="0.3"/></feComponentTransfer>
+                                <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+                            </filter>
+                        </defs>
+                        <!-- Rounded Card Background -->
+                        <rect width="200" height="200" rx="28" fill="url(#bgBob)"/>
+                        
+                        <!-- Floor Shadow -->
+                        <ellipse cx="100" cy="178" rx="60" ry="10" fill="#020617" opacity="0.15"/>
+
+                        <!-- Plush Bob Body -->
+                        <rect x="58" y="28" width="84" height="128" rx="42" fill="url(#bobBody)" filter="url(#shadowDepth)"/>
+                        
+                        <!-- Plush Fabric Seam Stitches -->
+                        <path d="M 100 28 L 100 52" stroke="#D97706" stroke-linecap="round" stroke-dasharray="2 3" stroke-width="1.5"/>
+
+                        <!-- Leather Goggle Strap -->
+                        <rect x="52" y="55" width="96" height="16" rx="3" fill="#0F172A"/>
+                        <line x1="54" y1="58" x2="146" y2="58" stroke="#475569" stroke-dasharray="2 2" stroke-width="1"/>
+                        <line x1="54" y1="68" x2="146" y2="68" stroke="#475569" stroke-dasharray="2 2" stroke-width="1"/>
+
+                        <!-- Goggle Left (Brown Iris) -->
+                        <circle cx="82" cy="63" r="18" fill="url(#chromeGoggle)"/>
+                        <circle cx="82" cy="63" r="13" fill="#020617"/>
+                        <circle cx="82" cy="63" r="11" fill="#FFFFFF"/>
+                        <circle cx="82" cy="63" r="6" fill="url(#eyeBrown)"/>
+                        <circle cx="82" cy="63" r="2.5" fill="#020617"/>
+                        <ellipse cx="79" cy="60" rx="2.5" ry="1.5" transform="rotate(-20 79 60)" fill="#FFFFFF" opacity="0.9"/>
+                        <circle cx="82" cy="63" r="11" fill="url(#lensReflect)"/>
+
+                        <!-- Goggle Right (Green Iris) -->
+                        <circle cx="118" cy="63" r="18" fill="url(#chromeGoggle)"/>
+                        <circle cx="118" cy="63" r="13" fill="#020617"/>
+                        <circle cx="118" cy="63" r="11" fill="#FFFFFF"/>
+                        <circle cx="118" cy="63" r="6" fill="url(#eyeGreen)"/>
+                        <circle cx="118" cy="63" r="2.5" fill="#020617"/>
+                        <ellipse cx="115" cy="60" rx="2.5" ry="1.5" transform="rotate(-20 115 60)" fill="#FFFFFF" opacity="0.9"/>
+                        <circle cx="118" cy="63" r="11" fill="url(#lensReflect)"/>
+
+                        <!-- Happy Mouth -->
+                        <path d="M 83 92 Q 100 108 117 92" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+
+                        <!-- Denim Overalls -->
+                        <path d="M 66 108 L 134 108 C 134 140 125 152 100 152 C 75 152 66 140 66 108 Z" fill="url(#denimBlue)"/>
+                        <path d="M 74 95 L 86 95 L 86 112 L 74 112 Z" fill="url(#denimBlue)"/>
+                        <path d="M 114 95 L 126 95 L 126 112 L 114 112 Z" fill="url(#denimBlue)"/>
+                        <circle cx="80" cy="110" r="2.5" fill="#F8FAFC"/>
+                        <circle cx="120" cy="110" r="2.5" fill="#F8FAFC"/>
+
+                        <!-- Detailed Tim Bear in Hand -->
+                        <g filter="url(#shadowDepth)">
+                            <circle cx="138" cy="122" r="13" fill="#8B4513"/>
+                            <circle cx="131" cy="112" r="4.5" fill="#70380D"/>
+                            <circle cx="145" cy="112" r="4.5" fill="#70380D"/>
+                            <circle cx="138" cy="124" r="4" fill="#FDE68A"/>
+                            <circle cx="138" cy="123" r="1.5" fill="#361102"/>
+                            <!-- Button Eyes -->
+                            <circle cx="133" cy="119" r="2" fill="#1E293B"/>
+                            <circle cx="143" cy="119" r="2" fill="#1E293B"/>
+                            <line x1="132" y1="119" x2="134" y2="119" stroke="#FFF"/>
+                            <line x1="142" y1="119" x2="144" y2="119" stroke="#FFF"/>
+                        </g>
                     </svg>
                 `,
                 stuartUkulele: `
-                    <svg viewBox="0 0 200 200" class="w-full h-full p-4 drop-shadow-md">
-                        <rect width="200" height="200" rx="30" fill="#E0F2FE"/>
+                    <svg viewBox="0 0 200 200" class="w-full h-full p-2 drop-shadow-xl">
+                        <defs>
+                            <linearGradient id="bgStuart" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#F0F9FF"/>
+                                <stop offset="100%" stop-color="#E0F2FE"/>
+                            </linearGradient>
+                            <radialGradient id="stuartBody" cx="35%" cy="30%" r="70%">
+                                <stop offset="0%" stop-color="#FFE033"/>
+                                <stop offset="60%" stop-color="#FFD000"/>
+                                <stop offset="100%" stop-color="#C79200"/>
+                            </radialGradient>
+                            <linearGradient id="woodUkulele" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#D97706"/>
+                                <stop offset="50%" stop-color="#B45309"/>
+                                <stop offset="100%" stop-color="#78350F"/>
+                            </linearGradient>
+                            <linearGradient id="chromeGoggle2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#FFFFFF"/>
+                                <stop offset="40%" stop-color="#CBD5E1"/>
+                                <stop offset="80%" stop-color="#334155"/>
+                            </linearGradient>
+                        </defs>
+                        <rect width="200" height="200" rx="28" fill="url(#bgStuart)"/>
+                        <ellipse cx="100" cy="178" rx="55" ry="9" fill="#020617" opacity="0.15"/>
+
                         <!-- Stuart Body -->
-                        <rect x="65" y="25" width="70" height="130" rx="35" fill="#FFD000"/>
-                        <!-- Hair Strand -->
-                        <path d="M 100 25 Q 95 10 90 5 M 100 25 Q 105 10 110 5" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
-                        <!-- One Big Goggle Eye -->
-                        <rect x="60" y="55" width="80" height="14" fill="#334155"/>
-                        <circle cx="100" cy="62" r="20" fill="#94A3B8" stroke="#334155" stroke-width="4"/>
-                        <circle cx="100" cy="62" r="14" fill="white"/>
-                        <circle cx="100" cy="62" r="6" fill="#78350F"/>
-                        <path d="M 88 95 Q 100 105 112 95" stroke="#334155" stroke-width="4" stroke-linecap="round" fill="none"/>
+                        <rect x="62" y="22" width="76" height="135" rx="38" fill="url(#stuartBody)"/>
+
+                        <!-- Hair Strands -->
+                        <path d="M 100 22 C 95 10, 85 8, 80 5 M 100 22 C 105 10, 115 8, 120 5" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round"/>
+
+                        <!-- Strap & Big Center Eye Goggle -->
+                        <rect x="56" y="50" width="88" height="16" rx="3" fill="#0F172A"/>
+                        <circle cx="100" cy="58" r="22" fill="url(#chromeGoggle2)"/>
+                        <circle cx="100" cy="58" r="16" fill="#020617"/>
+                        <circle cx="100" cy="58" r="14" fill="#FFFFFF"/>
+                        <circle cx="100" cy="58" r="7" fill="url(#eyeBrown)"/>
+                        <circle cx="100" cy="58" r="3" fill="#020617"/>
+                        <ellipse cx="96" cy="54" rx="3" ry="1.8" transform="rotate(-20 96 54)" fill="#FFFFFF" opacity="0.95"/>
+                        <circle cx="100" cy="58" r="14" fill="url(#lensReflect)"/>
+
+                        <!-- Cool Smirk -->
+                        <path d="M 88 88 Q 100 96 112 88" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+
                         <!-- Overalls -->
-                        <path d="M 70 110 L 130 110 L 130 148 Q 100 155 70 148 Z" fill="#1B4998"/>
-                        <!-- Wooden Ukulele -->
-                        <path d="M 70 130 Q 80 110 100 135 Q 120 110 130 130 Q 135 155 100 150 Z" fill="#B45309"/>
-                        <circle cx="100" cy="138" r="6" fill="#78350F"/>
-                        <rect x="98" y="105" width="4" height="30" fill="#D97706"/>
+                        <path d="M 68 102 L 132 102 C 132 140 122 150 100 150 C 78 150 68 140 68 102 Z" fill="url(#denimBlue)"/>
+
+                        <!-- Realistic Wooden Ukulele -->
+                        <g transform="rotate(-15 100 135)">
+                            <!-- Ukulele Body -->
+                            <path d="M 65 130 C 50 115 50 145 68 155 C 80 162 110 162 122 155 C 140 145 140 115 125 130 C 115 140 75 140 65 130 Z" fill="url(#woodUkulele)"/>
+                            <!-- Sound Hole -->
+                            <circle cx="95" cy="140" r="7" fill="#451A03" stroke="#FDE68A" stroke-width="1"/>
+                            <!-- Fretboard & Headstock -->
+                            <rect x="91" y="95" width="8" height="40" fill="#451A03"/>
+                            <polygon points="87,85 103,85 100,95 90,95" fill="#78350F"/>
+                            <!-- Strings -->
+                            <line x1="93" y1="88" x2="93" y2="152" stroke="#E2E8F0" stroke-width="0.8" opacity="0.9"/>
+                            <line x1="95" y1="88" x2="95" y2="152" stroke="#E2E8F0" stroke-width="0.8" opacity="0.9"/>
+                            <line x1="97" y1="88" x2="97" y2="152" stroke="#E2E8F0" stroke-width="0.8" opacity="0.9"/>
+                        </g>
                     </svg>
                 `,
                 minionHoodie: `
-                    <svg viewBox="0 0 200 200" class="w-full h-full p-4 drop-shadow-md">
-                        <rect width="200" height="200" rx="30" fill="#FEF3C7"/>
-                        <!-- Yellow Hoodie Outer -->
-                        <path d="M 40 70 L 65 40 L 135 40 L 160 70 L 180 110 L 155 120 L 150 170 L 50 170 L 45 120 L 20 110 Z" fill="#FFD000" stroke="#E6BA00" stroke-width="3"/>
-                        <!-- Hoodie Drawstrings -->
-                        <path d="M 85 85 L 85 125 M 115 85 L 115 125" stroke="#1B4998" stroke-width="3" stroke-linecap="round"/>
-                        <!-- Minion Goggles Hood Graphic -->
-                        <rect x="60" y="55" width="80" height="12" fill="#334155"/>
-                        <circle cx="85" cy="61" r="12" fill="#94A3B8" stroke="#334155" stroke-width="2"/>
-                        <circle cx="85" cy="61" r="7" fill="white"/>
-                        <circle cx="85" cy="61" r="3" fill="#334155"/>
-                        <circle cx="115" cy="61" r="12" fill="#94A3B8" stroke="#334155" stroke-width="2"/>
-                        <circle cx="115" cy="61" r="7" fill="white"/>
-                        <circle cx="115" cy="61" r="3" fill="#334155"/>
-                        <!-- Chest Graphic 'BELLO!' -->
-                        <rect x="70" y="115" width="60" height="35" rx="8" fill="#1B4998"/>
-                        <text x="100" y="137" font-size="12" font-weight="900" fill="#FFD000" text-anchor="middle">BELLO!</text>
+                    <svg viewBox="0 0 200 200" class="w-full h-full p-2 drop-shadow-xl">
+                        <defs>
+                            <linearGradient id="hoodieYellow" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#FFE033"/>
+                                <stop offset="60%" stop-color="#FFD000"/>
+                                <stop offset="100%" stop-color="#D99B00"/>
+                            </linearGradient>
+                            <linearGradient id="fabricShade" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.3"/>
+                                <stop offset="100%" stop-color="#020617" stop-opacity="0.25"/>
+                            </linearGradient>
+                        </defs>
+                        <rect width="200" height="200" rx="28" fill="#FEF3C7"/>
+                        <ellipse cx="100" cy="180" rx="65" ry="8" fill="#020617" opacity="0.12"/>
+
+                        <!-- Hoodie Outer Silhouette with 3D Folds -->
+                        <path d="M 40 70 Q 100 25 160 70 L 180 115 L 152 125 L 148 172 L 52 172 L 48 125 L 20 115 Z" fill="url(#hoodieYellow)"/>
+                        <path d="M 40 70 Q 100 25 160 70 L 180 115 L 152 125 L 148 172 L 52 172 L 48 125 L 20 115 Z" fill="url(#fabricShade)"/>
+
+                        <!-- Hood Inner Cavity Shadow -->
+                        <path d="M 60 72 Q 100 48 140 72 Q 100 92 60 72 Z" fill="#B45309" opacity="0.3"/>
+
+                        <!-- Goggles Hood Graphic (Realistic Embossed Patch) -->
+                        <rect x="62" y="50" width="76" height="12" rx="3" fill="#0F172A"/>
+                        <circle cx="84" cy="56" r="11" fill="url(#chromeGoggle2)"/>
+                        <circle cx="84" cy="56" r="7" fill="#020617"/>
+                        <circle cx="84" cy="56" r="5" fill="#FFFFFF"/>
+                        <circle cx="84" cy="56" r="2.5" fill="#78350F"/>
+                        
+                        <circle cx="116" cy="56" r="11" fill="url(#chromeGoggle2)"/>
+                        <circle cx="116" cy="56" r="7" fill="#020617"/>
+                        <circle cx="116" cy="56" r="5" fill="#FFFFFF"/>
+                        <circle cx="116" cy="56" r="2.5" fill="#15803D"/>
+
+                        <!-- Woven Drawstrings -->
+                        <path d="M 86 80 Q 82 110 88 130 M 114 80 Q 118 110 112 130" stroke="#1B4998" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+                        <!-- Metal Aglets -->
+                        <rect x="85" y="128" width="5" height="7" rx="1" fill="#94A3B8"/>
+                        <rect x="110" y="128" width="5" height="7" rx="1" fill="#94A3B8"/>
+
+                        <!-- Kangaroo Pocket -->
+                        <path d="M 58 135 L 142 135 L 136 172 L 64 172 Z" fill="#E6A100" stroke="#B45309" stroke-width="1.5"/>
+
+                        <!-- Screenprinted 'BELLO!' Typography -->
+                        <rect x="65" y="98" width="70" height="28" rx="8" fill="#1B4998" filter="url(#shadowDepth)"/>
+                        <text x="100" y="117" font-size="13" font-weight="900" fill="#FFD000" text-anchor="middle" letter-spacing="1">BELLO!</text>
                     </svg>
                 `,
                 freezeRay: `
-                    <svg viewBox="0 0 200 200" class="w-full h-full p-4 drop-shadow-md">
-                        <rect width="200" height="200" rx="30" fill="#F0F9FF"/>
-                        <!-- Freeze Ray Metallic Gun Body -->
-                        <path d="M 30 80 L 120 70 L 160 60 L 175 80 L 130 95 L 110 100 L 95 150 L 70 145 L 80 100 L 30 95 Z" fill="#94A3B8" stroke="#334155" stroke-width="3"/>
-                        <!-- Ray Nozzle Rings -->
-                        <rect x="155" y="55" width="10" height="35" rx="3" fill="#38BDF8"/>
-                        <rect x="170" y="50" width="12" height="45" rx="4" fill="#0284C7"/>
-                        <!-- Ice Tank Chamber -->
-                        <rect x="65" y="75" width="45" height="22" rx="10" fill="#BAE6FD" stroke="#0284C7" stroke-width="2"/>
-                        <!-- Gru G-Logo on Gun -->
-                        <circle cx="50" cy="87" r="10" fill="#1B4998"/>
-                        <text x="47" y="91" font-size="11" font-weight="bold" fill="#FFD000">G</text>
-                        <!-- Ice Blast Rays -->
-                        <path d="M 185 72 L 198 65 M 188 78 L 199 85" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+                    <svg viewBox="0 0 200 200" class="w-full h-full p-2 drop-shadow-xl">
+                        <defs>
+                            <linearGradient id="gunMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#F1F5F9"/>
+                                <stop offset="40%" stop-color="#94A3B8"/>
+                                <stop offset="80%" stop-color="#475569"/>
+                                <stop offset="100%" stop-color="#1E293B"/>
+                            </linearGradient>
+                            <linearGradient id="cryoTube" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="#38BDF8"/>
+                                <stop offset="50%" stop-color="#BAE6FD"/>
+                                <stop offset="100%" stop-color="#0284C7"/>
+                            </linearGradient>
+                        </defs>
+                        <rect width="200" height="200" rx="28" fill="#F0F9FF"/>
+                        <ellipse cx="100" cy="175" rx="60" ry="8" fill="#020617" opacity="0.12"/>
+
+                        <!-- Metallic Freeze Ray Blaster -->
+                        <!-- Handle -->
+                        <path d="M 80 100 L 68 152 Q 65 160 76 162 L 92 158 L 100 100 Z" fill="#334155" stroke="#1E293B" stroke-width="2"/>
+                        <!-- Trigger -->
+                        <path d="M 92 110 Q 82 120 92 128" stroke="#38BDF8" stroke-width="3" fill="none"/>
+
+                        <!-- Main Metallic Chamber Body -->
+                        <path d="M 28 85 L 125 72 L 165 60 L 178 82 L 135 98 L 108 102 L 28 98 Z" fill="url(#gunMetal)" filter="url(#shadowDepth)"/>
+
+                        <!-- Cryo Ice Tank Container (Glowing Glass) -->
+                        <rect x="60" y="76" width="50" height="22" rx="11" fill="url(#cryoTube)" stroke="#0284C7" stroke-width="2"/>
+                        <!-- Internal Frozen Bubbles -->
+                        <circle cx="72" cy="87" r="3" fill="#FFFFFF" opacity="0.8"/>
+                        <circle cx="85" cy="83" r="2" fill="#FFFFFF" opacity="0.9"/>
+                        <circle cx="98" cy="88" r="4" fill="#FFFFFF" opacity="0.7"/>
+
+                        <!-- Ray Barrel Ring Nozzles -->
+                        <rect x="150" y="56" width="12" height="38" rx="4" fill="#38BDF8" stroke="#0284C7" stroke-width="1.5"/>
+                        <rect x="166" y="50" width="14" height="50" rx="5" fill="#0284C7" stroke="#075985" stroke-width="1.5"/>
+
+                        <!-- Gru G-Logo Steel Badge -->
+                        <circle cx="46" cy="91" r="11" fill="#1B4998" stroke="#94A3B8" stroke-width="1.5"/>
+                        <text x="42.5" y="95.5" font-size="12" font-weight="900" fill="#FFD000">G</text>
+
+                        <!-- Ice Energy Blast Particles -->
+                        <path d="M 185 75 L 196 68 M 188 82 L 198 88 M 184 62 L 192 56" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+                        <circle cx="194" cy="75" r="2.5" fill="#BAE6FD"/>
                     </svg>
                 `,
                 bananaPowerbank: `
-                    <svg viewBox="0 0 200 200" class="w-full h-full p-4 drop-shadow-md">
-                        <rect width="200" height="200" rx="30" fill="#FEF9C3"/>
-                        <!-- Banana Shape -->
-                        <path d="M 40 60 Q 90 20 150 70 Q 180 120 130 160 Q 80 170 50 120 Q 30 90 40 60 Z" fill="#FFD000" stroke="#E6BA00" stroke-width="4"/>
-                        <path d="M 38 58 L 28 50" stroke="#78350F" stroke-width="8" stroke-linecap="round"/>
-                        <path d="M 130 160 L 138 168" stroke="#78350F" stroke-width="8" stroke-linecap="round"/>
-                        <!-- Minion Eye Goggles Wrapped on Banana -->
-                        <rect x="75" y="80" width="55" height="12" fill="#334155"/>
-                        <circle cx="102" cy="86" r="14" fill="#94A3B8" stroke="#334155" stroke-width="3"/>
-                        <circle cx="102" cy="86" r="9" fill="white"/>
-                        <circle cx="102" cy="86" r="4" fill="#334155"/>
-                        <!-- USB Ports & Battery Level LEDs -->
-                        <rect x="80" y="115" width="35" height="12" rx="6" fill="#334155"/>
-                        <circle cx="88" cy="121" r="2" fill="#22C55E"/>
-                        <circle cx="95" cy="121" r="2" fill="#22C55E"/>
-                        <circle cx="102" cy="121" r="2" fill="#22C55E"/>
-                        <circle cx="109" cy="121" r="2" fill="#94A3B8"/>
+                    <svg viewBox="0 0 200 200" class="w-full h-full p-2 drop-shadow-xl">
+                        <defs>
+                            <linearGradient id="bananaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#FFF066"/>
+                                <stop offset="50%" stop-color="#FFD000"/>
+                                <stop offset="100%" stop-color="#E69D00"/>
+                            </linearGradient>
+                        </defs>
+                        <rect width="200" height="200" rx="28" fill="#FEF9C3"/>
+                        <ellipse cx="100" cy="178" rx="55" ry="8" fill="#020617" opacity="0.12"/>
+
+                        <!-- 3D Curved Banana Powerbank Casing -->
+                        <path d="M 35 65 C 80 15, 145 35, 165 75 C 185 115, 150 160, 125 165 C 85 173, 42 125, 35 65 Z" fill="url(#bananaGrad)" filter="url(#shadowDepth)"/>
+                        
+                        <!-- Stem Caps (Matte Brown) -->
+                        <path d="M 35 65 L 24 55 Q 20 52 25 48 L 32 54 Z" fill="#5F370E"/>
+                        <path d="M 125 165 L 132 172 Q 136 176 130 178 L 122 170 Z" fill="#5F370E"/>
+
+                        <!-- Minion Goggle Badge Wrapped around Powerbank -->
+                        <rect x="75" y="78" width="56" height="14" rx="3" fill="#0F172A"/>
+                        <circle cx="103" cy="85" r="15" fill="url(#chromeGoggle2)"/>
+                        <circle cx="103" cy="85" r="10" fill="#020617"/>
+                        <circle cx="103" cy="85" r="8" fill="#FFFFFF"/>
+                        <circle cx="103" cy="85" r="4" fill="url(#eyeBrown)"/>
+                        <circle cx="103" cy="85" r="1.5" fill="#020617"/>
+                        <circle cx="103" cy="85" r="8" fill="url(#lensReflect)"/>
+
+                        <!-- Fast Charging USB-C Ports & LED Level Indicators -->
+                        <rect x="78" y="112" width="40" height="15" rx="7.5" fill="#1E293B"/>
+                        <!-- Glowing Battery LEDs -->
+                        <circle cx="87" cy="119.5" r="2" fill="#22C55E"/>
+                        <circle cx="94" cy="119.5" r="2" fill="#22C55E"/>
+                        <circle cx="101" cy="119.5" r="2" fill="#22C55E"/>
+                        <circle cx="108" cy="119.5" r="2" fill="#64748B"/>
                     </svg>
                 `,
                 kevinDenimJacket: `
-                    <svg viewBox="0 0 200 200" class="w-full h-full p-4 drop-shadow-md">
-                        <rect width="200" height="200" rx="30" fill="#EFF6FF"/>
-                        <!-- Blue Denim Jacket Body -->
-                        <path d="M 45 60 L 75 35 L 125 35 L 155 60 L 180 100 L 155 110 L 150 165 L 50 165 L 45 110 L 20 100 Z" fill="#1B4998" stroke="#1E3A8A" stroke-width="3"/>
-                        <!-- Collar & Lapel -->
-                        <path d="M 75 35 L 100 70 L 125 35" fill="#2563EB" stroke="#1E3A8A" stroke-width="2"/>
-                        <!-- Yellow Stitching Lines -->
-                        <path d="M 100 70 L 100 165 M 70 80 L 70 165 M 130 80 L 130 165" stroke="#FFD000" stroke-width="2" stroke-dasharray="4,3"/>
-                        <!-- Minion Goggles Patch -->
-                        <rect x="115" y="90" width="28" height="20" rx="4" fill="#FFD000"/>
-                        <circle cx="129" cy="100" r="6" fill="#94A3B8" stroke="#334155" stroke-width="1.5"/>
-                        <circle cx="129" cy="100" r="2" fill="#334155"/>
+                    <svg viewBox="0 0 200 200" class="w-full h-full p-2 drop-shadow-xl">
+                        <defs>
+                            <linearGradient id="denimTexture" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#3B82F6"/>
+                                <stop offset="50%" stop-color="#1D4ED8"/>
+                                <stop offset="100%" stop-color="#1E3A8A"/>
+                            </linearGradient>
+                        </defs>
+                        <rect width="200" height="200" rx="28" fill="#EFF6FF"/>
+                        <ellipse cx="100" cy="178" rx="60" ry="8" fill="#020617" opacity="0.12"/>
+
+                        <!-- Photorealistic Denim Jacket Outer Cut -->
+                        <path d="M 42 62 L 72 38 L 128 38 L 158 62 L 182 102 L 158 112 L 152 168 L 48 168 L 42 112 L 18 102 Z" fill="url(#denimTexture)" filter="url(#shadowDepth)"/>
+
+                        <!-- Folded Collar -->
+                        <path d="M 72 38 L 100 75 L 128 38 M 72 38 L 42 62 M 128 38 L 158 62" stroke="#1E3A8A" stroke-width="3" fill="#2563EB"/>
+
+                        <!-- Golden Stitching Accent Lines -->
+                        <path d="M 100 75 L 100 168 M 68 85 L 68 168 M 132 85 L 132 168" stroke="#F59E0B" stroke-width="2" stroke-dasharray="4 3"/>
+
+                        <!-- Copper Rivets & Buttons -->
+                        <circle cx="100" cy="95" r="3.5" fill="#D97706" stroke="#78350F" stroke-width="1"/>
+                        <circle cx="100" cy="118" r="3.5" fill="#D97706" stroke="#78350F" stroke-width="1"/>
+                        <circle cx="100" cy="141" r="3.5" fill="#D97706" stroke="#78350F" stroke-width="1"/>
+
+                        <!-- Embroidered Minion Eye Patch on Chest Pocket -->
+                        <rect x="114" y="92" width="30" height="22" rx="5" fill="#FFD000" stroke="#B45309" stroke-width="1.5"/>
+                        <circle cx="129" cy="103" r="7" fill="url(#chromeGoggle2)"/>
+                        <circle cx="129" cy="103" r="4" fill="#020617"/>
+                        <circle cx="129" cy="103" r="2" fill="#FFFFFF"/>
                     </svg>
                 `,
                 ottoPetRockLamp: `
-                    <svg viewBox="0 0 200 200" class="w-full h-full p-4 drop-shadow-md">
-                        <rect width="200" height="200" rx="30" fill="#FAF5FF"/>
-                        <!-- Glowing Warm Pedestal Lamp Base -->
-                        <ellipse cx="100" cy="155" rx="55" ry="15" fill="#FFD000" opacity="0.6"/>
-                        <rect x="60" y="145" width="80" height="15" rx="7" fill="#334155"/>
-                        <!-- Otto's Pet Rock Body -->
-                        <path d="M 55 125 Q 40 70 100 50 Q 160 70 145 125 Z" fill="#78350F" stroke="#451A03" stroke-width="3"/>
-                        <!-- Big Friendly Minion Eyes on Rock -->
-                        <circle cx="82" cy="85" r="14" fill="white" stroke="#451A03" stroke-width="2"/>
-                        <circle cx="82" cy="85" r="5" fill="#334155"/>
-                        <circle cx="118" cy="85" r="14" fill="white" stroke="#451A03" stroke-width="2"/>
-                        <circle cx="118" cy="85" r="5" fill="#334155"/>
-                        <!-- Open Braces Smile (Otto style) -->
-                        <path d="M 82 108 Q 100 122 118 108" stroke="#FEF3C7" stroke-width="4" stroke-linecap="round" fill="none"/>
+                    <svg viewBox="0 0 200 200" class="w-full h-full p-2 drop-shadow-xl">
+                        <defs>
+                            <radialGradient id="rockTexture" x1="30%" y1="30%" r="70%">
+                                <stop offset="0%" stop-color="#A8A29E"/>
+                                <stop offset="50%" stop-color="#78716C"/>
+                                <stop offset="100%" stop-color="#292524"/>
+                            </radialGradient>
+                            <radialGradient id="warmGlow" cx="50%" cy="50%" r="50%">
+                                <stop offset="0%" stop-color="#FDE047" stop-opacity="0.8"/>
+                                <stop offset="100%" stop-color="#FACC15" stop-opacity="0"/>
+                            </radialGradient>
+                        </defs>
+                        <rect width="200" height="200" rx="28" fill="#FAF5FF"/>
+                        
+                        <!-- Glowing Base Pedestal Ring -->
+                        <ellipse cx="100" cy="158" rx="60" ry="16" fill="url(#warmGlow)"/>
+                        <rect x="55" y="146" width="90" height="16" rx="8" fill="#1C1917" stroke="#44403C" stroke-width="1.5"/>
+
+                        <!-- Otto's Pet Rock (3D Shaded Stone Texture) -->
+                        <path d="M 52 130 C 35 75, 90 45, 100 45 C 120 45, 165 75, 148 130 C 135 145, 65 145, 52 130 Z" fill="url(#rockTexture)" filter="url(#shadowDepth)"/>
+
+                        <!-- Realistic Goggle Eyes -->
+                        <circle cx="80" cy="85" r="15" fill="url(#chromeGoggle2)"/>
+                        <circle cx="80" cy="85" r="10" fill="#FFFFFF"/>
+                        <circle cx="80" cy="85" r="4.5" fill="#1C1917"/>
+                        <ellipse cx="78" cy="82" rx="2" ry="1" fill="#FFF"/>
+
+                        <circle cx="120" cy="85" r="15" fill="url(#chromeGoggle2)"/>
+                        <circle cx="120" cy="85" r="10" fill="#FFFFFF"/>
+                        <circle cx="120" cy="85" r="4.5" fill="#1C1917"/>
+                        <ellipse cx="118" cy="82" rx="2" ry="1" fill="#FFF"/>
+
+                        <!-- Metallic Braces Smile (Otto Style) -->
+                        <path d="M 80 112 Q 100 128 120 112" stroke="#E7E5E4" stroke-width="3" stroke-linecap="round" fill="none"/>
+                        <!-- Braces Brackets -->
+                        <rect x="88" y="114" width="4" height="4" fill="#94A3B8"/>
+                        <rect x="98" y="117" width="4" height="4" fill="#94A3B8"/>
+                        <rect x="108" y="114" width="4" height="4" fill="#94A3B8"/>
                     </svg>
                 `,
                 minionEarbuds: `
-                    <svg viewBox="0 0 200 200" class="w-full h-full p-4 drop-shadow-md">
-                        <rect width="200" height="200" rx="30" fill="#F0FDF4"/>
-                        <!-- Charging Case (Minion Goggles Shape) -->
-                        <rect x="45" y="70" width="110" height="80" rx="35" fill="#FFD000" stroke="#E6BA00" stroke-width="3"/>
-                        <!-- Case Black Strap -->
-                        <rect x="45" y="100" width="110" height="16" fill="#334155"/>
-                        <!-- Dual Goggle Lenses on Case -->
-                        <circle cx="80" cy="108" r="16" fill="#94A3B8" stroke="#334155" stroke-width="3"/>
-                        <circle cx="80" cy="108" r="10" fill="white"/>
-                        <circle cx="80" cy="108" r="4" fill="#334155"/>
-                        <circle cx="120" cy="108" r="16" fill="#94A3B8" stroke="#334155" stroke-width="3"/>
-                        <circle cx="120" cy="108" r="10" fill="white"/>
-                        <circle cx="120" cy="108" r="4" fill="#334155"/>
-                        <!-- Left Wireless Earbud Floating -->
-                        <circle cx="65" cy="45" r="12" fill="#FFD000" stroke="#334155" stroke-width="2"/>
-                        <rect x="62" y="52" width="6" height="18" rx="3" fill="#334155"/>
-                        <!-- Right Wireless Earbud Floating -->
-                        <circle cx="135" cy="45" r="12" fill="#FFD000" stroke="#334155" stroke-width="2"/>
-                        <rect x="132" y="52" width="6" height="18" rx="3" fill="#334155"/>
+                    <svg viewBox="0 0 200 200" class="w-full h-full p-2 drop-shadow-xl">
+                        <defs>
+                            <linearGradient id="caseYellow" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#FFE033"/>
+                                <stop offset="60%" stop-color="#FFD000"/>
+                                <stop offset="100%" stop-color="#C79200"/>
+                            </linearGradient>
+                        </defs>
+                        <rect width="200" height="200" rx="28" fill="#F0FDF4"/>
+                        <ellipse cx="100" cy="178" rx="55" ry="8" fill="#020617" opacity="0.12"/>
+
+                        <!-- Wireless Earbud Charging Case Body -->
+                        <rect x="42" y="68" width="116" height="84" rx="36" fill="url(#caseYellow)" filter="url(#shadowDepth)"/>
+                        <line x1="42" y1="95" x2="158" y2="95" stroke="#B45309" stroke-width="1.5"/>
+
+                        <!-- Dual Lens Style Goggles on Front of Case -->
+                        <rect x="42" y="98" width="116" height="16" fill="#0F172A"/>
+                        <circle cx="80" cy="106" r="16" fill="url(#chromeGoggle2)"/>
+                        <circle cx="80" cy="106" r="10" fill="#020617"/>
+                        <circle cx="80" cy="106" r="8" fill="#FFFFFF"/>
+                        <circle cx="80" cy="106" r="4" fill="#1E293B"/>
+
+                        <circle cx="120" cy="106" r="16" fill="url(#chromeGoggle2)"/>
+                        <circle cx="120" cy="106" r="10" fill="#020617"/>
+                        <circle cx="120" cy="106" r="8" fill="#FFFFFF"/>
+                        <circle cx="120" cy="106" r="4" fill="#1E293B"/>
+
+                        <!-- Left Wireless Earbud Floating Above Case -->
+                        <g filter="url(#shadowDepth)">
+                            <circle cx="68" cy="42" r="12" fill="url(#caseYellow)" stroke="#0F172A" stroke-width="1.5"/>
+                            <rect x="65" y="49" width="6" height="18" rx="3" fill="#0F172A"/>
+                            <circle cx="68" cy="42" r="5" fill="#334155"/>
+                        </g>
+
+                        <!-- Right Wireless Earbud Floating Above Case -->
+                        <g filter="url(#shadowDepth)">
+                            <circle cx="132" cy="42" r="12" fill="url(#caseYellow)" stroke="#0F172A" stroke-width="1.5"/>
+                            <rect x="129" y="49" width="6" height="18" rx="3" fill="#0F172A"/>
+                            <circle cx="132" cy="42" r="5" fill="#334155"/>
+                        </g>
                     </svg>
                 `
             };

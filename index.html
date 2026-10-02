@@ -126,8 +126,18 @@
                     </div>
                 </a>
 
+                <!-- Desktop Nav Links -->
+                <nav class="hidden lg:flex items-center gap-6 font-bold text-sm text-slate-700">
+                    <a href="#catalog" class="hover:text-minion-blue transition-colors">Catalog</a>
+                    <a href="#about" class="hover:text-minion-blue transition-colors flex items-center gap-1">
+                        <span>About Us</span>
+                        <span class="bg-amber-100 text-amber-800 text-[10px] px-2 py-0.5 rounded-full font-black">Gru HQ</span>
+                    </a>
+                    <a href="#features" class="hover:text-minion-blue transition-colors">Why BelloMart</a>
+                </nav>
+
                 <!-- Search Bar (Desktop) -->
-                <div class="hidden md:flex flex-1 max-w-md relative">
+                <div class="hidden md:flex flex-1 max-w-sm relative">
                     <input type="text" id="searchInput" oninput="handleSearch()" placeholder="Search plushies, hoodies, goggles..." 
                            class="w-full bg-slate-100 border border-slate-200 rounded-full py-2.5 pl-11 pr-4 text-sm focus:outline-none focus:ring-2 focus:ring-minion-yellow focus:bg-white transition-all shadow-inner">
                     <i data-lucide="search" class="w-4 h-4 absolute left-4 top-3.5 text-slate-400"></i>
@@ -153,8 +163,13 @@
                 </div>
             </div>
 
-            <!-- Mobile Search Bar -->
-            <div class="md:hidden pb-4">
+            <!-- Mobile Navigation Links & Search Bar -->
+            <div class="md:hidden pb-4 space-y-3">
+                <div class="flex items-center justify-around border-b border-slate-100 pb-2 text-xs font-bold text-slate-700">
+                    <a href="#catalog" class="hover:text-minion-blue">Catalog</a>
+                    <a href="#about" class="hover:text-minion-blue text-amber-600">About Us</a>
+                    <a href="#features" class="hover:text-minion-blue">Why BelloMart</a>
+                </div>
                 <div class="relative">
                     <input type="text" id="mobileSearchInput" oninput="handleSearch(true)" placeholder="Search Minion Merch..." 
                            class="w-full bg-slate-100 border border-slate-200 rounded-full py-2 pl-10 pr-4 text-sm focus:outline-none focus:ring-2 focus:ring-minion-yellow">
@@ -183,9 +198,10 @@
                         <a href="#catalog" class="bg-minion-blue hover:bg-minion-blueDark text-white font-bold px-6 py-3 rounded-full shadow-lg shadow-blue-900/20 transition-all hover:-translate-y-0.5">
                             Shop Trending Merch
                         </a>
-                        <button onclick="filterCategory('Gadgets')" class="bg-white/80 hover:bg-white text-slate-900 font-bold px-6 py-3 rounded-full border border-slate-300 shadow-sm transition-all">
-                            Gru's Gadgets
-                        </button>
+                        <a href="#about" class="bg-white/90 hover:bg-white text-slate-900 font-bold px-6 py-3 rounded-full border border-slate-300 shadow-sm transition-all flex items-center gap-1.5">
+                            <span>Meet The Squad</span>
+                            <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+                        </a>
                     </div>
                 </div>
                 <!-- Banner Image Graphic featuring Bob & Tim Minion -->
@@ -349,8 +365,133 @@
 
     </main>
 
+    <!-- ABOUT US SECTION -->
+    <section id="about" class="bg-gradient-to-b from-amber-50/80 via-white to-slate-50 py-16 border-t border-slate-200/80 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <!-- Section Title -->
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="bg-minion-yellow text-slate-900 font-extrabold text-xs uppercase tracking-widest px-3 py-1 rounded-full border border-yellow-300 shadow-sm inline-block mb-3">
+                    🍌 The BelloMart Story
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight leading-tight">
+                    Welcome to <span class="text-minion-blue">BelloMart</span> HQ!
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-3 leading-relaxed">
+                    Born deep inside Felonious Gru's underground secret laboratory, BelloMart was established with a single chaotic mission: to deliver 100% authentic, high-energy Minion merchandise and banana joy to fans across the globe!
+                </p>
+            </div>
+
+            <!-- 3 Key Pillars / Story Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-14">
+                
+                <div class="bg-white p-6 rounded-3xl border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col items-center text-center group">
+                    <div class="w-16 h-16 bg-amber-100 rounded-2xl flex items-center justify-center text-amber-600 mb-4 group-hover:scale-110 transition-transform">
+                        <i data-lucide="flask-conical" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-slate-900 mb-2">Gru Lab Approved</h3>
+                    <p class="text-slate-600 text-xs leading-relaxed">
+                        Every gadget, plushie, and hoodie is tested under extreme lab conditions (including accidental freeze-ray blasts) to guarantee top quality.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-3xl border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col items-center text-center group">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-2xl flex items-center justify-center text-yellow-600 mb-4 group-hover:scale-110 transition-transform">
+                        <span class="text-3xl">🍌</span>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-slate-900 mb-2">Banana Guaranteed</h3>
+                    <p class="text-slate-600 text-xs leading-relaxed">
+                        We don't just sell merchandise; we deliver smiles, belly laughs, and pure Minion energy straight to your front door.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-3xl border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col items-center text-center group">
+                    <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center text-blue-600 mb-4 group-hover:scale-110 transition-transform">
+                        <i data-lucide="globe" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-slate-900 mb-2">Global Minion Tribe</h3>
+                    <p class="text-slate-600 text-xs leading-relaxed">
+                        Over 1,000,000 satisfied fans across the world have joined our yellow squad. No evil plan required—just pure fun!
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Meet The Team Cards -->
+            <div class="bg-gradient-to-r from-minion-blue to-minion-blueDark rounded-3xl p-8 text-white shadow-xl">
+                <div class="text-center mb-8">
+                    <span class="text-minion-yellow font-bold text-xs uppercase tracking-widest">Our Leadership Squad</span>
+                    <h3 class="text-2xl font-black mt-1">Meet The Key Operatives</h3>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                    <!-- Bob -->
+                    <div class="bg-white/10 backdrop-blur-md p-4 rounded-2xl border border-white/10 flex flex-col items-center hover:bg-white/20 transition-colors">
+                        <div class="w-16 h-16 bg-amber-300 rounded-full flex items-center justify-center text-slate-900 font-black text-2xl mb-3 shadow-md">
+                            👀
+                        </div>
+                        <h4 class="font-extrabold text-sm text-minion-yellow">Bob</h4>
+                        <p class="text-[11px] text-slate-200 font-medium">Chief Hug Officer (CHO)</p>
+                        <p class="text-[10px] text-slate-300 mt-2 italic">"King Bob says hug Tim!"</p>
+                    </div>
+
+                    <!-- Stuart -->
+                    <div class="bg-white/10 backdrop-blur-md p-4 rounded-2xl border border-white/10 flex flex-col items-center hover:bg-white/20 transition-colors">
+                        <div class="w-16 h-16 bg-amber-300 rounded-full flex items-center justify-center text-slate-900 font-black text-2xl mb-3 shadow-md">
+                            🎸
+                        </div>
+                        <h4 class="font-extrabold text-sm text-minion-yellow">Stuart</h4>
+                        <p class="text-[11px] text-slate-200 font-medium">Head of Rock & Chaos</p>
+                        <p class="text-[10px] text-slate-300 mt-2 italic">"Ukulele solo incoming!"</p>
+                    </div>
+
+                    <!-- Kevin -->
+                    <div class="bg-white/10 backdrop-blur-md p-4 rounded-2xl border border-white/10 flex flex-col items-center hover:bg-white/20 transition-colors">
+                        <div class="w-16 h-16 bg-amber-300 rounded-full flex items-center justify-center text-slate-900 font-black text-2xl mb-3 shadow-md">
+                            📋
+                        </div>
+                        <h4 class="font-extrabold text-sm text-minion-yellow">Kevin</h4>
+                        <p class="text-[11px] text-slate-200 font-medium">Master Plan Director</p>
+                        <p class="text-[10px] text-slate-300 mt-2 italic">"Bello! Leave it to me."</p>
+                    </div>
+
+                    <!-- Gru -->
+                    <div class="bg-white/10 backdrop-blur-md p-4 rounded-2xl border border-white/10 flex flex-col items-center hover:bg-white/20 transition-colors">
+                        <div class="w-16 h-16 bg-amber-300 rounded-full flex items-center justify-center text-slate-900 font-black text-2xl mb-3 shadow-md">
+                            🚀
+                        </div>
+                        <h4 class="font-extrabold text-sm text-minion-yellow">Gru</h4>
+                        <p class="text-[11px] text-slate-200 font-medium">Supreme General Boss</p>
+                        <p class="text-[10px] text-slate-300 mt-2 italic">"Light the freeze ray!"</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fun Facts Bar -->
+            <div class="mt-12 grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
+                <div class="bg-white p-4 rounded-2xl border border-slate-200/60 shadow-sm">
+                    <span class="block text-2xl sm:text-3xl font-black text-slate-900">10M+</span>
+                    <span class="text-xs text-slate-500 font-bold uppercase tracking-wider">Bananas Consumed</span>
+                </div>
+                <div class="bg-white p-4 rounded-2xl border border-slate-200/60 shadow-sm">
+                    <span class="block text-2xl sm:text-3xl font-black text-minion-blue">100%</span>
+                    <span class="text-xs text-slate-500 font-bold uppercase tracking-wider">Licensed Merch</span>
+                </div>
+                <div class="bg-white p-4 rounded-2xl border border-slate-200/60 shadow-sm">
+                    <span class="block text-2xl sm:text-3xl font-black text-slate-900">24/7</span>
+                    <span class="text-xs text-slate-500 font-bold uppercase tracking-wider">Minion Support</span>
+                </div>
+                <div class="bg-white p-4 rounded-2xl border border-slate-200/60 shadow-sm">
+                    <span class="block text-2xl sm:text-3xl font-black text-amber-500">50+</span>
+                    <span class="text-xs text-slate-500 font-bold uppercase tracking-wider">Countries Shipped</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
     <!-- Value Proposition Features Bar -->
-    <section class="bg-white border-t border-b border-slate-200 py-10 my-8">
+    <section id="features" class="bg-white border-t border-b border-slate-200 py-10 my-8">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center md:text-left">
                 <div class="flex flex-col md:flex-row items-center gap-4 p-2">
@@ -425,13 +566,13 @@
 
                 <!-- Quick Links -->
                 <div>
-                    <h5 class="text-white font-bold mb-4 text-sm uppercase tracking-wider">Shop Merch</h5>
+                    <h5 class="text-white font-bold mb-4 text-sm uppercase tracking-wider">Shop & About</h5>
                     <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li><a href="#about" class="hover:text-minion-yellow transition-colors font-semibold text-minion-yellow">About BelloMart HQ</a></li>
                         <li><a href="#catalog" onclick="filterCategory('Plushies')" class="hover:text-minion-yellow transition-colors">Plushies & Toys</a></li>
                         <li><a href="#catalog" onclick="filterCategory('Apparel')" class="hover:text-minion-yellow transition-colors">Apparel & Costumes</a></li>
                         <li><a href="#catalog" onclick="filterCategory('Gadgets')" class="hover:text-minion-yellow transition-colors">Gru Tech & Electronics</a></li>
                         <li><a href="#catalog" onclick="filterCategory('Accessories')" class="hover:text-minion-yellow transition-colors">Home & Accessories</a></li>
-                        <li><a href="#catalog" onclick="filterCategory('All')" class="hover:text-minion-yellow transition-colors">View All Products</a></li>
                     </ul>
                 </div>
 
@@ -721,13 +862,10 @@
        target="_blank" 
        rel="noopener noreferrer" 
        aria-label="Chat on WhatsApp" 
-       class="fixed bottom-5 left-5 z-40 bg-[#25D366] hover:bg-[#20ba5a] text-white p-3.5 rounded-full shadow-2xl flex items-center gap-2 group transition-all duration-300 hover:scale-110 active:scale-95 border-2 border-white">
+       class="fixed bottom-5 left-5 z-40 bg-[#25D366] hover:bg-[#20ba5a] text-white p-3.5 rounded-full shadow-2xl flex items-center justify-center border-2 border-white transition-all duration-300 hover:scale-110 active:scale-95">
         <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
             <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
         </svg>
-        <span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-500 ease-in-out whitespace-nowrap text-xs font-bold pl-0 group-hover:pl-1">
-            Chat with us
-        </span>
     </a>
 
     <!-- TOAST NOTIFICATION CONTAINER -->
@@ -1398,16 +1536,18 @@
                                     <span class="text-slate-400 font-normal">(${p.reviews})</span>
                                 </div>
                             </div>
-                            <h3 class="font-bold text-slate-900 text-base line-clamp-1 mb-2 hover:text-minion-blue cursor-pointer" onclick="openQuickView(${p.id})">${p.name}</h3>
-                            <p class="text-xs text-slate-500 line-clamp-2 mb-4">${p.description}</p>
+                            <h3 class="font-bold text-slate-900 text-base line-clamp-1 mb-2 hover:text-minion-blue transition-colors cursor-pointer" onclick="openQuickView(${p.id})">${p.name}</h3>
+                            <p class="text-xs text-slate-500 line-clamp-2 mb-4 leading-relaxed">${p.description}</p>
                         </div>
 
-                        <!-- Price & Add To Cart -->
                         <div class="flex items-center justify-between pt-3 border-t border-slate-100">
-                            <span class="text-xl font-black text-slate-900">$${p.price.toFixed(2)}</span>
-                            <button onclick="addToCart(${p.id})" class="bg-minion-yellow hover:bg-minion-yellowDark text-slate-900 font-extrabold px-4 py-2 rounded-xl text-xs flex items-center gap-1.5 transition-all active:scale-95 shadow-sm">
-                                <i data-lucide="shopping-bag" class="w-4 h-4"></i>
-                                <span>Add</span>
+                            <div>
+                                <span class="text-xs text-slate-400 block font-medium">Price</span>
+                                <span class="text-xl font-black text-slate-900">$${p.price.toFixed(2)}</span>
+                            </div>
+                            <button onclick="addToCart(${p.id})" class="bg-minion-yellow hover:bg-minion-yellowDark text-slate-900 font-extrabold px-4 py-2.5 rounded-2xl shadow-sm hover:shadow-md transition-all active:scale-95 flex items-center gap-1.5 text-xs">
+                                <i data-lucide="plus" class="w-4 h-4"></i>
+                                <span>Add to Cart</span>
                             </button>
                         </div>
                     </div>
@@ -1418,143 +1558,9 @@
         }
 
         // CART LOGIC
-        function addToCart(productId, quantity = 1) {
-            const product = PRODUCTS.find(p => p.id === productId);
-            if (!product) return;
-
-            const existingIndex = cart.findIndex(item => item.id === productId);
-            if (existingIndex > -1) {
-                cart[existingIndex].qty += quantity;
-            } else {
-                cart.push({ ...product, qty: quantity });
-            }
-
-            updateCartUI();
-            showToast(`Added "${product.name}" to cart! 🍌`);
-        }
-
-        function updateCartQuantity(productId, delta) {
-            const index = cart.findIndex(item => item.id === productId);
-            if (index > -1) {
-                cart[index].qty += delta;
-                if (cart[index].qty <= 0) {
-                    cart.splice(index, 1);
-                }
-            }
-            updateCartUI();
-        }
-
-        function removeFromCart(productId) {
-            cart = cart.filter(item => item.id !== productId);
-            updateCartUI();
-            showToast("Item removed from cart.");
-        }
-
-        function updateCartUI() {
-            const totalQty = cart.reduce((acc, item) => acc + item.qty, 0);
-            const subtotal = cart.reduce((acc, item) => acc + (item.price * item.qty), 0);
-            const discount = (subtotal * discountPercentage) / 100;
-            const shipping = subtotal > 50 || subtotal === 0 ? 0 : 5.99;
-            const grandTotal = subtotal - discount + shipping;
-
-            // Badges
-            document.getElementById('cartCountBadge').innerText = totalQty;
-            document.getElementById('cartHeaderCount').innerText = totalQty;
-
-            // Free Shipping Progress
-            const freeShippingRemaining = Math.max(0, 50 - subtotal);
-            const percent = Math.min(100, (subtotal / 50) * 100);
-            document.getElementById('freeShippingBar').style.width = `${percent}%`;
-            
-            if (subtotal >= 50) {
-                document.getElementById('freeShippingText').innerHTML = `<span class="text-emerald-700 font-bold">🎉 Free Express Shipping Unlocked!</span>`;
-            } else {
-                document.getElementById('freeShippingRemaining').innerText = `$${freeShippingRemaining.toFixed(2)} away`;
-            }
-
-            // Render Cart Items
-            const itemsList = document.getElementById('cartItemsList');
-            const emptyMsg = document.getElementById('emptyCartMessage');
-            const cartFooter = document.getElementById('cartFooter');
-
-            if (cart.length === 0) {
-                itemsList.innerHTML = '';
-                emptyMsg.classList.remove('hidden');
-                cartFooter.classList.add('hidden');
-            } else {
-                emptyMsg.classList.add('hidden');
-                cartFooter.classList.remove('hidden');
-
-                itemsList.innerHTML = cart.map(item => `
-                    <div class="flex gap-3 bg-slate-50 p-3 rounded-2xl border border-slate-200/80 items-center">
-                        <div class="w-16 h-16 rounded-xl bg-white shrink-0 overflow-hidden flex items-center justify-center">
-                            ${generateMinionSvg(item.svgKey)}
-                        </div>
-                        <div class="flex-1 min-w-0">
-                            <h4 class="font-bold text-xs text-slate-900 truncate">${item.name}</h4>
-                            <p class="text-xs font-extrabold text-minion-blue mt-0.5">$${item.price.toFixed(2)}</p>
-                            <div class="flex items-center gap-2 mt-2">
-                                <div class="flex items-center border border-slate-300 rounded-lg bg-white">
-                                    <button onclick="updateCartQuantity(${item.id}, -1)" class="px-2 py-0.5 text-slate-600 hover:bg-slate-100 font-bold text-xs">-</button>
-                                    <span class="px-2 text-xs font-bold text-slate-800">${item.qty}</span>
-                                    <button onclick="updateCartQuantity(${item.id}, 1)" class="px-2 py-0.5 text-slate-600 hover:bg-slate-100 font-bold text-xs">+</button>
-                                </div>
-                            </div>
-                        </div>
-                        <button onclick="removeFromCart(${item.id})" class="p-2 text-slate-400 hover:text-slate-600">
-                            <i data-lucide="trash-2" class="w-4 h-4"></i>
-                        </button>
-                    </div>
-                `).join('');
-            }
-
-            // Calculations
-            document.getElementById('cartSubtotal').innerText = `$${subtotal.toFixed(2)}`;
-            document.getElementById('cartShipping').innerText = shipping === 0 ? "FREE" : `$${shipping.toFixed(2)}`;
-            document.getElementById('cartTotal').innerText = `$${grandTotal.toFixed(2)}`;
-
-            if (discountPercentage > 0) {
-                document.getElementById('discountRow').classList.remove('hidden');
-                document.getElementById('discountPercent').innerText = discountPercentage;
-                document.getElementById('cartDiscount').innerText = `-$${discount.toFixed(2)}`;
-            } else {
-                document.getElementById('discountRow').classList.add('hidden');
-            }
-
-            // Checkout Summary Sync
-            document.getElementById('checkoutSubtotal').innerText = `$${subtotal.toFixed(2)}`;
-            document.getElementById('checkoutShipping').innerText = shipping === 0 ? "FREE" : `$${shipping.toFixed(2)}`;
-            document.getElementById('checkoutGrandTotal').innerText = `$${grandTotal.toFixed(2)}`;
-
-            lucide.createIcons();
-        }
-
-        // PROMO CODE LOGIC
-        function applyPromoCode() {
-            const input = document.getElementById('promoCodeInput').value.trim().toUpperCase();
-            const msg = document.getElementById('promoMessage');
-
-            if (input === 'BANANA10') {
-                discountPercentage = 10;
-                msg.innerText = "✓ 10% Discount applied!";
-                msg.className = "text-xs font-semibold text-emerald-600 block";
-                showToast("Promo Code BANANA10 Applied!");
-            } else if (input === 'BELLO20') {
-                discountPercentage = 20;
-                msg.innerText = "✓ 20% Super Minion Discount applied!";
-                msg.className = "text-xs font-semibold text-emerald-600 block";
-                showToast("Promo Code BELLO20 Applied!");
-            } else {
-                msg.innerText = "× Invalid promo code. Try BANANA10";
-                msg.className = "text-xs font-semibold text-red-500 block";
-            }
-            updateCartUI();
-        }
-
-        // CART DRAWER TOGGLE
         function toggleCart() {
-            const overlay = document.getElementById('cartOverlay');
             const drawer = document.getElementById('cartDrawer');
+            const overlay = document.getElementById('cartOverlay');
             
             const isOpen = !drawer.classList.contains('translate-x-full');
             if (isOpen) {
@@ -1566,24 +1572,142 @@
             }
         }
 
-        // QUICK VIEW MODAL LOGIC
+        function addToCart(productId, qty = 1) {
+            const product = PRODUCTS.find(p => p.id === productId);
+            if (!product) return;
+
+            const existingIndex = cart.findIndex(item => item.id === productId);
+            if (existingIndex > -1) {
+                cart[existingIndex].qty += qty;
+            } else {
+                cart.push({ ...product, qty });
+            }
+
+            updateCartUI();
+            showToast(`Added ${product.name} to cart! 🍌`);
+        }
+
+        function updateCartQty(productId, change) {
+            const item = cart.find(i => i.id === productId);
+            if (!item) return;
+
+            item.qty += change;
+            if (item.qty <= 0) {
+                cart = cart.filter(i => i.id !== productId);
+            }
+
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            const list = document.getElementById('cartItemsList');
+            const emptyMsg = document.getElementById('emptyCartMessage');
+            const cartFooter = document.getElementById('cartFooter');
+            
+            const totalCount = cart.reduce((acc, item) => acc + item.qty, 0);
+            
+            // Badges
+            document.getElementById('cartCountBadge').innerText = totalCount;
+            document.getElementById('cartHeaderCount').innerText = totalCount;
+
+            if (cart.length === 0) {
+                list.classList.add('hidden');
+                emptyMsg.classList.remove('hidden');
+                cartFooter.classList.add('hidden');
+            } else {
+                list.classList.remove('hidden');
+                emptyMsg.classList.add('hidden');
+                cartFooter.classList.remove('hidden');
+
+                list.innerHTML = cart.map(item => `
+                    <div class="flex items-center gap-3 p-3 bg-slate-50 border border-slate-200 rounded-2xl relative group">
+                        <div class="w-16 h-16 bg-white rounded-xl overflow-hidden shrink-0 flex items-center justify-center border border-slate-100">
+                            ${generateMinionSvg(item.svgKey)}
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <h4 class="font-extrabold text-slate-900 text-xs truncate">${item.name}</h4>
+                            <span class="text-xs font-bold text-minion-blue">$${item.price.toFixed(2)}</span>
+                            <div class="flex items-center gap-2 mt-2">
+                                <button onclick="updateCartQty(${item.id}, -1)" class="w-6 h-6 rounded-lg bg-white border border-slate-300 text-slate-600 font-bold text-xs flex items-center justify-center hover:bg-slate-100">-</button>
+                                <span class="text-xs font-bold px-1">${item.qty}</span>
+                                <button onclick="updateCartQty(${item.id}, 1)" class="w-6 h-6 rounded-lg bg-white border border-slate-300 text-slate-600 font-bold text-xs flex items-center justify-center hover:bg-slate-100">+</button>
+                            </div>
+                        </div>
+                        <button onclick="updateCartQty(${item.id}, -${item.qty})" class="text-slate-400 hover:text-red-500 p-1 transition-colors">
+                            <i data-lucide="trash-2" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                `).join('');
+            }
+
+            // Calculations
+            const subtotal = cart.reduce((acc, item) => acc + (item.price * item.qty), 0);
+            const discountAmt = (subtotal * discountPercentage) / 100;
+            const shipping = subtotal >= 50 || subtotal === 0 ? 0 : 5.99;
+            const grandTotal = subtotal - discountAmt + shipping;
+
+            document.getElementById('cartSubtotal').innerText = `$${subtotal.toFixed(2)}`;
+            document.getElementById('cartDiscount').innerText = `-$${discountAmt.toFixed(2)}`;
+            document.getElementById('cartShipping').innerText = shipping === 0 ? 'FREE' : `$${shipping.toFixed(2)}`;
+            document.getElementById('cartTotal').innerText = `$${grandTotal.toFixed(2)}`;
+
+            // Free shipping bar calculation
+            const freeShippingBar = document.getElementById('freeShippingBar');
+            const freeShippingRemaining = document.getElementById('freeShippingRemaining');
+            if (subtotal >= 50) {
+                freeShippingBar.style.width = '100%';
+                freeShippingRemaining.innerText = 'Unlocked! 🎉';
+            } else {
+                const pct = Math.min(100, (subtotal / 50) * 100);
+                freeShippingBar.style.width = `${pct}%`;
+                freeShippingRemaining.innerText = `$${(50 - subtotal).toFixed(2)} away`;
+            }
+
+            lucide.createIcons();
+        }
+
+        function applyPromoCode() {
+            const code = document.getElementById('promoCodeInput').value.trim().toUpperCase();
+            const msg = document.getElementById('promoMessage');
+            const discountRow = document.getElementById('discountRow');
+
+            if (code === 'BANANA10') {
+                discountPercentage = 10;
+                msg.className = 'text-xs font-semibold text-emerald-600';
+                msg.innerText = '🍌 Coupon BANANA10 applied! (10% OFF)';
+                msg.classList.remove('hidden');
+                discountRow.classList.remove('hidden');
+                document.getElementById('discountPercent').innerText = '10';
+            } else {
+                msg.className = 'text-xs font-semibold text-red-500';
+                msg.innerText = 'Invalid promo code. Try BANANA10!';
+                msg.classList.remove('hidden');
+            }
+
+            updateCartUI();
+        }
+
+        // QUICK VIEW MODAL
         function openQuickView(productId) {
-            selectedQvProduct = PRODUCTS.find(p => p.id === productId);
-            if (!selectedQvProduct) return;
+            const product = PRODUCTS.find(p => p.id === productId);
+            if (!product) return;
 
+            selectedQvProduct = product;
             qvQty = 1;
-            document.getElementById('qvQtyVal').innerText = qvQty;
-            document.getElementById('qvTitle').innerText = selectedQvProduct.name;
-            document.getElementById('qvCategory').innerText = selectedQvProduct.category;
-            document.getElementById('qvPrice').innerText = `$${selectedQvProduct.price.toFixed(2)}`;
-            document.getElementById('qvDescription').innerText = selectedQvProduct.description;
-            document.getElementById('qvImageContainer').innerHTML = generateMinionSvg(selectedQvProduct.svgKey);
-            document.getElementById('qvRatingText').innerText = `(${selectedQvProduct.rating} / 5.0 - ${selectedQvProduct.reviews} reviews)`;
 
-            // Star Rating Generation
-            const starsContainer = document.getElementById('qvStars');
-            starsContainer.innerHTML = Array.from({length: 5}, (_, i) => `
-                <i data-lucide="star" class="w-4 h-4 ${i < Math.floor(selectedQvProduct.rating) ? 'fill-amber-400 text-amber-400' : 'text-slate-300'}"></i>
+            document.getElementById('qvCategory').innerText = product.category;
+            document.getElementById('qvTitle').innerText = product.name;
+            document.getElementById('qvRatingText').innerText = `(${product.rating} / 5.0 - ${product.reviews} reviews)`;
+            document.getElementById('qvPrice').innerText = `$${product.price.toFixed(2)}`;
+            document.getElementById('qvDescription').innerText = product.description;
+            document.getElementById('qvQtyVal').innerText = qvQty;
+
+            // Render SVG
+            document.getElementById('qvImageContainer').innerHTML = generateMinionSvg(product.svgKey);
+
+            // Stars
+            document.getElementById('qvStars').innerHTML = Array.from({length: 5}).map((_, i) => `
+                <i data-lucide="star" class="w-4 h-4 ${i < Math.floor(product.rating) ? 'fill-amber-400 text-amber-400' : 'text-slate-300'}"></i>
             `).join('');
 
             const overlay = document.getElementById('quickViewOverlay');
@@ -1596,8 +1720,17 @@
             lucide.createIcons();
         }
 
-        function adjustQvQty(delta) {
-            qvQty = Math.max(1, qvQty + delta);
+        function closeQuickView() {
+            const overlay = document.getElementById('quickViewOverlay');
+            const modal = document.getElementById('quickViewModal');
+
+            overlay.classList.add('opacity-0', 'pointer-events-none');
+            modal.classList.remove('scale-100');
+            modal.classList.add('scale-95');
+        }
+
+        function adjustQvQty(change) {
+            qvQty = Math.max(1, qvQty + change);
             document.getElementById('qvQtyVal').innerText = qvQty;
         }
 
@@ -1608,60 +1741,15 @@
             }
         }
 
-        function closeQuickView() {
-            const overlay = document.getElementById('quickViewOverlay');
-            const modal = document.getElementById('quickViewModal');
-
-            modal.classList.remove('scale-100');
-            modal.classList.add('scale-95');
-            overlay.classList.add('opacity-0', 'pointer-events-none');
-        }
-
-        // CHECKOUT MODAL LOGIC
-        function openCheckoutModal() {
-            if (cart.length === 0) {
-                showToast("Your cart is empty!");
-                return;
-            }
-            toggleCart(); // Close cart drawer
-            
-            const overlay = document.getElementById('checkoutOverlay');
-            overlay.classList.remove('opacity-0', 'pointer-events-none');
-        }
-
-        function closeCheckoutModal() {
-            const overlay = document.getElementById('checkoutOverlay');
-            overlay.classList.add('opacity-0', 'pointer-events-none');
-        }
-
-        function handleCheckoutSubmit(e) {
-            e.preventDefault();
-            closeCheckoutModal();
-
-            // Clear Cart
-            cart = [];
-            updateCartUI();
-
-            // Show Success Modal
-            document.getElementById('successOrderId').innerText = `#MN-${Math.floor(10000 + Math.random() * 90000)}`;
-            const successOverlay = document.getElementById('successOverlay');
-            successOverlay.classList.remove('opacity-0', 'pointer-events-none');
-        }
-
-        function closeSuccessModal() {
-            const successOverlay = document.getElementById('successOverlay');
-            successOverlay.classList.add('opacity-0', 'pointer-events-none');
-        }
-
         // WISHLIST LOGIC
         function toggleWishlist(productId) {
             const index = wishlist.indexOf(productId);
             if (index > -1) {
                 wishlist.splice(index, 1);
-                showToast("Removed from wishlist.");
+                showToast('Removed from wishlist');
             } else {
                 wishlist.push(productId);
-                showToast("Saved to wishlist! ❤️");
+                showToast('Added to wishlist ❤️');
             }
 
             const badge = document.getElementById('wishlistBadge');
@@ -1673,7 +1761,7 @@
             }
 
             renderProducts();
-            renderWishlistItems();
+            renderWishlistModal();
         }
 
         function toggleWishlistModal() {
@@ -1683,40 +1771,42 @@
             if (isOpen) {
                 overlay.classList.add('opacity-0', 'pointer-events-none');
             } else {
-                renderWishlistItems();
+                renderWishlistModal();
                 overlay.classList.remove('opacity-0', 'pointer-events-none');
             }
         }
 
-        function renderWishlistItems() {
+        function renderWishlistModal() {
             const container = document.getElementById('wishlistContainer');
             if (wishlist.length === 0) {
                 container.innerHTML = `
-                    <div class="text-center py-8 text-slate-400 text-xs">
-                        No saved items yet. Click the heart on any product card!
+                    <div class="text-center py-8 text-slate-400">
+                        <i data-lucide="heart-off" class="w-12 h-12 mx-auto mb-2 text-slate-300"></i>
+                        <p class="text-sm font-medium">Your wishlist is empty!</p>
                     </div>
                 `;
+                lucide.createIcons();
                 return;
             }
 
             const items = PRODUCTS.filter(p => wishlist.includes(p.id));
             container.innerHTML = items.map(item => `
-                <div class="flex items-center justify-between p-3 bg-slate-50 rounded-2xl border border-slate-200">
+                <div class="flex items-center justify-between p-3 bg-slate-50 border border-slate-200 rounded-2xl">
                     <div class="flex items-center gap-3">
-                        <div class="w-12 h-12 rounded-xl bg-white overflow-hidden flex items-center justify-center">
+                        <div class="w-12 h-12 bg-white rounded-xl overflow-hidden flex items-center justify-center border border-slate-200">
                             ${generateMinionSvg(item.svgKey)}
                         </div>
                         <div>
-                            <h4 class="font-bold text-xs text-slate-900">${item.name}</h4>
-                            <p class="text-xs font-black text-minion-blue">$${item.price.toFixed(2)}</p>
+                            <h4 class="font-extrabold text-slate-900 text-xs">${item.name}</h4>
+                            <span class="text-xs font-black text-minion-blue">$${item.price.toFixed(2)}</span>
                         </div>
                     </div>
                     <div class="flex items-center gap-2">
-                        <button onclick="addToCart(${item.id}); toggleWishlistModal();" class="bg-minion-yellow px-3 py-1.5 rounded-lg text-xs font-bold hover:bg-minion-yellowDark">
-                            Add to Cart
+                        <button onclick="addToCart(${item.id}); toggleWishlistModal();" class="bg-minion-yellow text-slate-900 text-xs font-bold px-3 py-1.5 rounded-xl hover:bg-minion-yellowDark transition-colors">
+                            Move to Cart
                         </button>
                         <button onclick="toggleWishlist(${item.id})" class="text-slate-400 hover:text-red-500 p-1">
-                            <i data-lucide="x" class="w-4 h-4"></i>
+                            <i data-lucide="trash-2" class="w-4 h-4"></i>
                         </button>
                     </div>
                 </div>
@@ -1725,20 +1815,63 @@
             lucide.createIcons();
         }
 
-        // NEWSLETTER SUBMISSION
+        // CHECKOUT & SUCCESS MODALS
+        function openCheckoutModal() {
+            if (cart.length === 0) return;
+
+            toggleCart(); // Close cart drawer
+            
+            const subtotal = cart.reduce((acc, item) => acc + (item.price * item.qty), 0);
+            const discountAmt = (subtotal * discountPercentage) / 100;
+            const shipping = subtotal >= 50 ? 0 : 5.99;
+            const grandTotal = subtotal - discountAmt + shipping;
+
+            document.getElementById('checkoutSubtotal').innerText = `$${subtotal.toFixed(2)}`;
+            document.getElementById('checkoutShipping').innerText = shipping === 0 ? 'FREE' : `$${shipping.toFixed(2)}`;
+            document.getElementById('checkoutGrandTotal').innerText = `$${grandTotal.toFixed(2)}`;
+
+            const overlay = document.getElementById('checkoutOverlay');
+            overlay.classList.remove('opacity-0', 'pointer-events-none');
+        }
+
+        function closeCheckoutModal() {
+            document.getElementById('checkoutOverlay').classList.add('opacity-0', 'pointer-events-none');
+        }
+
+        function handleCheckoutSubmit(event) {
+            event.preventDefault();
+            closeCheckoutModal();
+
+            // Generate Random Order ID
+            const orderId = '#MN-' + Math.floor(10000 + Math.random() * 90000);
+            document.getElementById('successOrderId').innerText = orderId;
+
+            // Open Success Modal
+            document.getElementById('successOverlay').classList.remove('opacity-0', 'pointer-events-none');
+
+            // Reset Cart
+            cart = [];
+            discountPercentage = 0;
+            updateCartUI();
+        }
+
+        function closeSuccessModal() {
+            document.getElementById('successOverlay').classList.add('opacity-0', 'pointer-events-none');
+        }
+
         function handleNewsletter(e) {
             e.preventDefault();
-            showToast("Bello! Welcome to the squad! 🍌 Check your email for 15% off.");
+            showToast('Bello! Newsletter subscription confirmed! Check your email for 15% code.');
             e.target.reset();
         }
 
-        // TOAST NOTIFICATION SYSTEM
+        // TOAST NOTIFICATIONS
         function showToast(message) {
             const container = document.getElementById('toastContainer');
             const toast = document.createElement('div');
-            toast.className = "bg-slate-900 text-white text-xs font-bold px-4 py-3 rounded-2xl shadow-2xl flex items-center gap-2 pointer-events-auto transform translate-y-4 opacity-0 transition-all duration-300 border border-slate-700";
+            toast.className = 'bg-slate-900 text-white text-xs font-bold px-4 py-3 rounded-2xl shadow-2xl flex items-center gap-2 transform translate-y-4 opacity-0 transition-all duration-300 border border-slate-700 pointer-events-auto';
             toast.innerHTML = `
-                <span>🍌</span>
+                <span class="text-minion-yellow text-base">🍌</span>
                 <span>${message}</span>
             `;
 
@@ -1749,7 +1882,7 @@
             }, 10);
 
             setTimeout(() => {
-                toast.classList.add('translate-y-4', 'opacity-0');
+                toast.classList.add('opacity-0', 'translate-y-2');
                 setTimeout(() => toast.remove(), 300);
             }, 3000);
         }
